@@ -32,7 +32,12 @@ from mcp.server.fastmcp import FastMCP
 # expects an HTTP server. When run locally by Claude Desktop / the MCP
 # Inspector, it's launched as a plain stdio subprocess and PORT is unset.
 _port = os.environ.get("PORT")
-mcp = FastMCP("toolbelt", host="0.0.0.0", port=int(_port) if _port else 8000)
+mcp = FastMCP(
+    "toolbelt", 
+    host="0.0.0.0", 
+    port=int(_port) if _port else 8000,
+    stateless_http=True
+)
 
 
 # ---------------------------------------------------------------------------
