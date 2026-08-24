@@ -1,0 +1,12 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+#
+# Toolbelt has no required config, secrets, or API keys — it's fully
+# self-contained — so configSchema is left empty.
+
+runtime: "container"
+
+startCommand:
+  type: "http"
+  configSchema:
+    type: object
+    properties: {}
